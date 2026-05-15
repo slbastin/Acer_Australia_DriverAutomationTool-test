@@ -31,6 +31,6 @@
 		<Link Type="XMLSource" URL="https://global-download.acer.com/supportfiles/files/support/sourcefile/msepm/AcerCatalog.xml"></Link>
 	</Manufacturer>
 		<Manufacturer Name="Acer Australia" >
-		<Link Type="XMLSource" URL="https://github.com/slbastin/Acer_Australia_DriverAutomationTool/blob/master/AcerAustraliaCatalog.xml"></Link>
+		<Link Type="XMLSource" URL="https://github.com/slbastin/Acer_Australia_DriverAutomationTool-test/blob/master/AcerAustraliaCatalog.xml"></Link>
 	</Manufacturer>
 </OEM>
